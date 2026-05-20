@@ -1,0 +1,14 @@
+Z:\C# Lab Activity\BankAccount Practice\obj\Debug\net8.0\BankAccount Practice.GeneratedMSBuildEditorConfig.editorconfig
+Z:\C# Lab Activity\BankAccount Practice\obj\Debug\net8.0\BankAccount Practice.AssemblyInfoInputs.cache
+Z:\C# Lab Activity\BankAccount Practice\obj\Debug\net8.0\BankAccount Practice.AssemblyInfo.cs
+Z:\C# Lab Activity\BankAccount Practice\obj\Debug\net8.0\BankAccount Practice.csproj.CoreCompileInputs.cache
+Z:\C# Lab Activity\BankAccount Practice\bin\Debug\net8.0\BankAccount Practice.exe
+Z:\C# Lab Activity\BankAccount Practice\bin\Debug\net8.0\BankAccount Practice.deps.json
+Z:\C# Lab Activity\BankAccount Practice\bin\Debug\net8.0\BankAccount Practice.runtimeconfig.json
+Z:\C# Lab Activity\BankAccount Practice\bin\Debug\net8.0\BankAccount Practice.dll
+Z:\C# Lab Activity\BankAccount Practice\bin\Debug\net8.0\BankAccount Practice.pdb
+Z:\C# Lab Activity\BankAccount Practice\obj\Debug\net8.0\BankAccount Practice.dll
+Z:\C# Lab Activity\BankAccount Practice\obj\Debug\net8.0\refint\BankAccount Practice.dll
+Z:\C# Lab Activity\BankAccount Practice\obj\Debug\net8.0\BankAccount Practice.pdb
+Z:\C# Lab Activity\BankAccount Practice\obj\Debug\net8.0\BankAccount Practice.genruntimeconfig.cache
+Z:\C# Lab Activity\BankAccount Practice\obj\Debug\net8.0\ref\BankAccount Practice.dll
